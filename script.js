@@ -170,8 +170,18 @@ const projects = [
 
     demo: "https://renukach-coder.github.io/movie-script-tool/"
    },
-   
 
+   {
+    title: "Personal Portfolio",
+
+    image: "images/portfolio.png",
+
+    description: "A modern and responsive personal portfolio website showcasing my skills, projects, certifications, and contact information with smooth animations and an intuitive user interface built using HTML, CSS and JavaScript.",
+
+    github: "https://github.com/renukach-coder/CodeAlpha_Portfolio",
+
+    demo: "https://renukach-coder.github.io/CodeAlpha_Portfolio/"
+},
 
     // add like this future projects unlimited
 
